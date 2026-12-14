@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Satoshi Square Bangkok · Every Monday</title>
+<meta name="description" content="Satoshi Square is the oldest cryptocurrency meetup in Thailand, running since 2014. Every Monday at 6:30 PM in Bangkok. No speakers, no agenda, just conversation.">
+<link rel="canonical" href="https://satoshi.in.th/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Satoshi Square Bangkok">
+<meta property="og:description" content="Thailand's oldest crypto meetup. Every Monday, 6:30 PM, Bangkok.">
+<meta property="og:url" content="https://satoshi.in.th/">
+<meta name="theme-color" content="#0d0d0f">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+  :root {
+    --bg: #0d0d0f;
+    --panel: #17171b;
+    --line: #2a2a31;
+    --text: #ece9e2;
+    --muted: #9b978d;
+    --orange: #f7931a;
+    --orange-ink: #1a1000;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.6 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Thai", sans-serif;
+  }
+  a { color: var(--orange); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 22px; }
+
+  header { padding: 72px 0 56px; border-bottom: 1px solid var(--line); }
+  .mark { width: 56px; height: 56px; display: block; margin-bottom: 28px; }
+  .kicker {
+    font: 600 13px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    letter-spacing: .14em; text-transform: uppercase; color: var(--orange);
+    margin: 0 0 14px;
+  }
+  h1 {
+    font-size: clamp(40px, 9vw, 72px); line-height: 1.02; letter-spacing: -.03em;
+    margin: 0 0 20px; text-wrap: balance;
+  }
+  .lede { font-size: 20px; color: var(--muted); max-width: 34em; margin: 0 0 32px; }
+
+  .when {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px;
+    background: var(--line); border: 1px solid var(--line); border-radius: 10px;
+    overflow: hidden; margin: 0 0 28px;
+  }
+  .when div { background: var(--panel); padding: 16px 18px; }
+  .when dt {
+    font: 600 11px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px;
+  }
+  .when dd { margin: 0; font-weight: 600; font-size: 18px; line-height: 1.3; }
+  .when dd small { display: block; font-weight: 400; font-size: 14px; color: var(--muted); }
+
+  .links { display: flex; flex-wrap: wrap; gap: 10px; }
+  .btn {
+    display: inline-block; padding: 12px 20px; border-radius: 8px;
+    border: 1px solid var(--line); background: var(--panel);
+    color: var(--text); text-decoration: none; font-weight: 600;
+  }
+  .btn:hover, .btn:focus-visible { border-color: var(--orange); }
+  .btn.primary { background: var(--orange); border-color: var(--orange); color: var(--orange-ink); }
+  .btn.primary:hover, .btn.primary:focus-visible { background: #ffa634; }
+
+  section { padding: 52px 0; border-bottom: 1px solid var(--line); }
+  h2 { font-size: 26px; letter-spacing: -.01em; margin: 0 0 16px; }
+  section p { margin: 0 0 14px; max-width: 38em; }
+  .topics { list-style: none; padding: 0; margin: 20px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  .topics li {
+    border: 1px solid var(--line); border-radius: 999px; padding: 5px 14px;
+    font-size: 15px; color: var(--muted);
+  }
+
+  .cal { width: 100%; height: 480px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); display: block; }
+  .note { font-size: 15px; color: var(--muted); margin-top: 14px; }
+
+  .join { display: grid; gap: 12px; grid-template-columns: repeat(3, 1fr); margin-top: 22px; }
+  .card {
+    display: block; padding: 20px; border-radius: 10px; text-decoration: none;
+    border: 1px solid var(--line); background: var(--panel); color: var(--text);
+  }
+  .card:hover, .card:focus-visible { border-color: var(--orange); }
+  .card b { display: block; font-size: 18px; margin-bottom: 4px; }
+  .card span { font-size: 15px; color: var(--muted); }
+
+  footer { padding: 32px 0 56px; font-size: 14px; color: var(--muted); }
+
+  @media (max-width: 620px) {
+    header { padding: 48px 0 40px; }
+    .when, .join { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <svg class="mark" viewBox="0 0 64 64" aria-hidden="true">
+      <rect width="64" height="64" rx="12" fill="#f7931a"/>
+      <text x="32" y="46" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="40" font-weight="700" fill="#1a1000">₿</text>
+    </svg>
+    <p class="kicker">Bangkok · since 2014</p>
+    <h1>Satoshi Square Bangkok</h1>
+    <p class="lede">The oldest cryptocurrency meetup in Thailand. Every Monday evening, with no speakers and no agenda. Just conversation over a cold drink.</p>
+
+    <dl class="when">
+      <div><dt>Next meetup</dt><dd id="next">Monday<small>every week</small></dd></div>
+      <div><dt>Time</dt><dd>6:30 PM<small>until late · Bangkok time</small></dd></div>
+      <div><dt>Where</dt><dd>Venue varies<small>see this week's listing</small></dd></div>
+    </dl>
+
+    <div class="links">
+      <a class="btn primary" href="https://luma.com/satoshisquare">RSVP on Luma</a>
+      <a class="btn" href="https://www.meetup.com/bangkok-satoshi-square/events/">Meetup</a>
+      <a class="btn" href="https://t.me/SatoshiSquareBKK">Telegram</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="wrap">
+      <h2>What to expect</h2>
+      <p>Satoshi Square is free-form. Turn up when you like, leave when you like. People usually stay until the venue closes. It brings together anyone with an interest in crypto and the subjects around it, from the curious newcomer to people who have been building since the early days.</p>
+      <p>It's free to attend. Buy your own drinks, and please leave the sales pitch at home.</p>
+      <ul class="topics">
+        <li>Bitcoin</li>
+        <li>Ethereum &amp; smart contract platforms</li>
+        <li>DeFi &amp; crypto markets</li>
+        <li>Macroeconomics</li>
+        <li>Cryptography</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Upcoming Mondays</h2>
+      <iframe class="cal" src="https://luma.com/embed/calendar/cal-U3Txrd4dEdT38CM/events?lt=dark" title="Satoshi Square Bangkok upcoming events on Luma" loading="lazy" allowfullscreen></iframe>
+      <p class="note">The venue can change from week to week. The current location is always on the <a href="https://luma.com/satoshisquare">Luma</a> and <a href="https://www.meetup.com/bangkok-satoshi-square/events/">Meetup</a> listings, and pinned in the <a href="https://t.me/SatoshiSquareBKK">Telegram group</a>.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Join in</h2>
+      <p>RSVP on whichever platform you prefer. The Telegram group is where the chat happens between Mondays.</p>
+      <div class="join">
+        <a class="card" href="https://luma.com/satoshisquare"><b>Luma</b><span>Event calendar and RSVP</span></a>
+        <a class="card" href="https://www.meetup.com/bangkok-satoshi-square/events/"><b>Meetup</b><span>5,000+ members</span></a>
+        <a class="card" href="https://t.me/SatoshiSquareBKK"><b>Telegram</b><span>@SatoshiSquareBKK</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">Satoshi Square Bangkok · Mondays, 6:30 PM ICT</div>
+</footer>
+
+<script>
+  // Show the date of the next Monday in Bangkok time (UTC+7, no DST).
+  (function () {
+    var bkk = new Date(Date.now() + 7 * 3600 * 1000);
+    var ahead = (8 - bkk.getUTCDay()) % 7; // 0 when today is Monday
+    bkk.setUTCDate(bkk.getUTCDate() + ahead);
+    var date = bkk.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' });
+    var label = ahead === 0 ? 'Tonight' : ahead === 1 ? 'Tomorrow' : 'Monday ' + date;
+    var sub = ahead <= 1 ? 'Monday ' + date : 'and every Monday';
+    document.getElementById('next').innerHTML = label + '<small>' + sub + '</small>';
+  })();
+</script>
+</body>
+</html>
